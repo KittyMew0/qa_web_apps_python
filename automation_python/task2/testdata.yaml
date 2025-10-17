@@ -1,0 +1,13 @@
+address: https://test-stand.gb.ru 
+sleep_time: 1
+browser: chrome
+wait: 3
+name: GB2023109911726
+passwd: 8f51f5c572
+
+create_post_btn: //*[@id="create-btn"]  
+post_title_input: //*[@id="create-item"]/div[1]/div/label/input 
+post_description_input: //*[@id="create-item"]/div[2]/div/label/textarea  
+post_content_input: //*[@id="create-item"]/div[3]/div/label/textarea 
+post_save_btn: //*[@id="create-item"]/div[4]/button[2]
+post_title_on_page: //*[@id="app"]/main/div/div[1]/h1 
